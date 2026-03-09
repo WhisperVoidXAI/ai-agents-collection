@@ -1,0 +1,9 @@
+Name: Jane Doe
+Email: jane.doe@techstartup.com
+Company: TechStartup Inc.
+Known Fields:
+- Role: Product Manager
+Missing Fields:
+- Industry
+- Company Size
+- Account Segment

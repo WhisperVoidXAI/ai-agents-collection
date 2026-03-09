@@ -1,0 +1,5 @@
+Policy Title: Data Privacy Policy
+Jurisdiction: Organization-wide
+Text:
+This policy outlines how personal data is collected, processed, stored,
+and protected across the organization, including employee and customer data.

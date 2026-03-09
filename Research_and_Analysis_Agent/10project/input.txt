@@ -1,0 +1,7 @@
+Asset: AI Infrastructure Company
+Sector: Artificial Intelligence
+Investment Horizon: 3–5 years
+Risk Tolerance: Moderate
+Assumptions:
+- Continued enterprise AI adoption
+- Increasing demand for scalable compute
