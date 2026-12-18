@@ -1,0 +1,9 @@
+name = "Cover Letter Writer"
+description = "Writes a tailored cover letter from a resume and job description."
+kind = "llm"
+temperature = 0.35
+language = "en"
+
+[inputs]  # input name = example file in examples/
+resume = "resume.txt"
+job = "job.txt"

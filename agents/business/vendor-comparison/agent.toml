@@ -1,0 +1,8 @@
+name = "Vendor Comparison"
+description = "Compares vendors on consistent criteria and surfaces trade-offs (Arabic prompt)."
+kind = "llm"
+temperature = 0.3
+language = "ar"
+
+[inputs]  # input name = example file in examples/
+vendors = "vendors.txt"

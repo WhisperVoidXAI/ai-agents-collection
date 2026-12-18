@@ -1,0 +1,8 @@
+name = "Funnel Optimizer"
+description = "Finds drop-off points in a conversion funnel and suggests fixes."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+funnel = "funnel.txt"

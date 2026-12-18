@@ -1,0 +1,6 @@
+name = "Habit Tracker"
+description = "Measures habit consistency and streaks and flags habits needing attention."
+kind = "python"
+
+[inputs]  # input name = example file in examples/
+habits = "habits.csv"

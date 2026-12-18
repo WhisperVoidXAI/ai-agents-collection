@@ -1,0 +1,8 @@
+name = "Email Summarizer"
+description = "Summarises an email into key points, action items, deadlines and urgency."
+kind = "llm"
+temperature = 0.2
+language = "en"
+
+[inputs]  # input name = example file in examples/
+email = "email.txt"

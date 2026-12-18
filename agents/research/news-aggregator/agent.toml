@@ -1,0 +1,8 @@
+name = "News Aggregator"
+description = "Groups news items into themes with short summaries."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+news = "news.txt"

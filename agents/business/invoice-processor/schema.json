@@ -1,0 +1,14 @@
+{
+  "vendor": "",
+  "invoice_number": "",
+  "invoice_date": "",
+  "line_items": [
+    {
+      "description": "",
+      "amount": ""
+    }
+  ],
+  "tax": "",
+  "total": "",
+  "validation_flags": []
+}

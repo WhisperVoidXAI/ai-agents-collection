@@ -1,0 +1,8 @@
+name = "A/B Test Designer"
+description = "Suggests A/B test hypotheses, variants and success metrics."
+kind = "llm"
+temperature = 0.4
+language = "en"
+
+[inputs]  # input name = example file in examples/
+context = "context.txt"

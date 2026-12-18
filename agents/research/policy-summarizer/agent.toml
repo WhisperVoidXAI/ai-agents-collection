@@ -1,0 +1,8 @@
+name = "Policy Document Summarizer"
+description = "Summarises a policy: obligations, scope and who is affected."
+kind = "llm"
+temperature = 0.25
+language = "en"
+
+[inputs]  # input name = example file in examples/
+policy = "policy.txt"

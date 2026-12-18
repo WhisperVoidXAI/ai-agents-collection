@@ -1,0 +1,8 @@
+name = "Email Marketing Writer"
+description = "Writes marketing email subject lines and body copy."
+kind = "llm"
+temperature = 0.4
+language = "en"
+
+[inputs]  # input name = example file in examples/
+brief = "brief.txt"

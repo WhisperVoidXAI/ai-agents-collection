@@ -1,0 +1,8 @@
+name = "SEO Keyword Expander"
+description = "Expands a seed keyword into clusters by search intent."
+kind = "llm"
+temperature = 0.4
+language = "en"
+
+[inputs]  # input name = example file in examples/
+seed = "seed.txt"

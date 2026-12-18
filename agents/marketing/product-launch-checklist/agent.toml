@@ -1,0 +1,8 @@
+name = "Product Launch Checklist"
+description = "Creates a phased launch checklist with owners and risks."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+product = "product.txt"

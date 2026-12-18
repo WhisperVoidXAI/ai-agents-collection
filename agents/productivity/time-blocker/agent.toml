@@ -1,0 +1,6 @@
+name = "Time Blocker"
+description = "Fits prioritised tasks into a workday with buffers; reports what does not fit."
+kind = "python"
+
+[inputs]  # input name = example file in examples/
+tasks = "tasks.csv"

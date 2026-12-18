@@ -1,0 +1,8 @@
+name = "KPI Dashboard Insights"
+description = "Interprets KPI figures: trends, risks, opportunities and focus areas (Arabic prompt)."
+kind = "llm"
+temperature = 0.3
+language = "ar"
+
+[inputs]  # input name = example file in examples/
+kpis = "kpis.txt"

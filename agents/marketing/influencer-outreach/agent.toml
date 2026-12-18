@@ -1,0 +1,8 @@
+name = "Influencer Outreach"
+description = "Drafts personalised influencer outreach messages."
+kind = "llm"
+temperature = 0.4
+language = "en"
+
+[inputs]  # input name = example file in examples/
+brief = "brief.txt"

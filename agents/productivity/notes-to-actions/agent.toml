@@ -1,0 +1,8 @@
+name = "Notes to Action Items"
+description = "Extracts action items with owners, deadlines and priority from notes."
+kind = "llm"
+temperature = 0.2
+language = "en"
+
+[inputs]  # input name = example file in examples/
+notes = "notes.txt"

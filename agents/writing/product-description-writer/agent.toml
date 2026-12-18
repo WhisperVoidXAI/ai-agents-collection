@@ -1,0 +1,8 @@
+name = "Product Description Writer"
+description = "Writes product descriptions and feature bullets."
+kind = "llm"
+temperature = 0.4
+language = "en"
+
+[inputs]  # input name = example file in examples/
+product = "product.txt"

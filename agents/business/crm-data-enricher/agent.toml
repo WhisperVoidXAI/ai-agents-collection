@@ -1,0 +1,8 @@
+name = "CRM Data Enricher"
+description = "Normalises and enriches raw CRM contact records."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+records = "records.txt"

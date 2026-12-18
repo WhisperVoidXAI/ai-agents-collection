@@ -1,0 +1,9 @@
+name = "Brand Voice Checker"
+description = "Reviews content against brand-voice guidelines and suggests revisions."
+kind = "llm"
+temperature = 0.2
+language = "en"
+
+[inputs]  # input name = example file in examples/
+guidelines = "guidelines.txt"
+content = "content.txt"

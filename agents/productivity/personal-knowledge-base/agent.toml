@@ -1,0 +1,6 @@
+name = "Personal Knowledge Base (RAG)"
+description = "Answers questions from your notes with embedding search and grounded generation."
+kind = "python"
+
+[inputs]  # input name = example file in examples/
+notes = "notes.txt"

@@ -1,0 +1,8 @@
+name = "Competitive Analysis"
+description = "Compares competitors' positioning, strengths and weaknesses."
+kind = "llm"
+temperature = 0.35
+language = "en"
+
+[inputs]  # input name = example file in examples/
+market = "market.txt"

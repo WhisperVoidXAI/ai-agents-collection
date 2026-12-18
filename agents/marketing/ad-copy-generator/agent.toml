@@ -1,0 +1,8 @@
+name = "Ad Copy Generator"
+description = "Generates ad headlines and copy variants for a product and audience."
+kind = "llm"
+temperature = 0.5
+language = "en"
+
+[inputs]  # input name = example file in examples/
+brief = "brief.txt"

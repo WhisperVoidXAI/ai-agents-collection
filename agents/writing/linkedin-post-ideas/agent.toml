@@ -1,0 +1,8 @@
+name = "LinkedIn Post Ideas"
+description = "Generates LinkedIn post ideas with hooks and angles."
+kind = "llm"
+temperature = 0.5
+language = "en"
+
+[inputs]  # input name = example file in examples/
+profile = "profile.txt"

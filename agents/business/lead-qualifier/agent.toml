@@ -1,0 +1,8 @@
+name = "Lead Qualifier"
+description = "Scores a sales lead against qualification criteria and explains the score."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+lead = "lead.txt"

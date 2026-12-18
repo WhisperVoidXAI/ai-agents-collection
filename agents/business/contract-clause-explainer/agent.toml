@@ -1,0 +1,8 @@
+name = "Contract Clause Explainer"
+description = "Explains contract clauses in plain language and flags risks."
+kind = "llm"
+temperature = 0.25
+language = "en"
+
+[inputs]  # input name = example file in examples/
+contract = "contract.txt"

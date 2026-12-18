@@ -1,0 +1,8 @@
+name = "SOP Generator"
+description = "Turns a process description into a structured standard operating procedure."
+kind = "llm"
+temperature = 0.25
+language = "en"
+
+[inputs]  # input name = example file in examples/
+process = "process.txt"

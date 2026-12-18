@@ -1,0 +1,12 @@
+{
+  "name": "",
+  "email": "",
+  "company": "",
+  "enriched_fields": {
+    "industry": "",
+    "company_size": "",
+    "account_segment": ""
+  },
+  "confidence": {},
+  "flags": []
+}

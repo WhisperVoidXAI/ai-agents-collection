@@ -1,0 +1,8 @@
+name = "Social Media Scheduler"
+description = "Plans a posting schedule across social channels."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+brief = "brief.txt"

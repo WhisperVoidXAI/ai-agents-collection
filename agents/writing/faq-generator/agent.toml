@@ -1,0 +1,8 @@
+name = "FAQ Generator"
+description = "Generates an FAQ from product or policy content."
+kind = "llm"
+temperature = 0.35
+language = "en"
+
+[inputs]  # input name = example file in examples/
+content = "content.txt"

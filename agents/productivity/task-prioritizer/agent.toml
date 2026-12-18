@@ -1,0 +1,6 @@
+name = "Task Prioritizer"
+description = "Scores tasks by urgency, impact, effort and blockers; returns Top 3, Next 5 and Defer lists."
+kind = "python"
+
+[inputs]  # input name = example file in examples/
+tasks = "tasks.csv"

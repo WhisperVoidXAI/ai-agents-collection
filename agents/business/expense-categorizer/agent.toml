@@ -1,0 +1,8 @@
+name = "Expense Categorizer"
+description = "Classifies expenses into accounting categories and highlights unusual spend."
+kind = "llm"
+temperature = 0.25
+language = "en"
+
+[inputs]  # input name = example file in examples/
+expenses = "expenses.txt"

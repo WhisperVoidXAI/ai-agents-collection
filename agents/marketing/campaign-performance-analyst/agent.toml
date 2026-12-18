@@ -1,0 +1,8 @@
+name = "Campaign Performance Analyst"
+description = "Analyses campaign metrics against goals (Arabic prompt)."
+kind = "llm"
+temperature = 0.3
+language = "ar"
+
+[inputs]  # input name = example file in examples/
+metrics = "metrics.txt"

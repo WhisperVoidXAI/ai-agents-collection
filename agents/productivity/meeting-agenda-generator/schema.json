@@ -1,0 +1,13 @@
+{
+  "meeting_title": "",
+  "objective": "",
+  "total_duration_minutes": 0,
+  "agenda": [
+    {
+      "topic": "",
+      "time_minutes": 0,
+      "owner": "",
+      "outcome": ""
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+name = "Meeting Agenda Generator"
+description = "Builds a timed meeting agenda with owners and expected outcomes."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+meeting = "meeting.txt"

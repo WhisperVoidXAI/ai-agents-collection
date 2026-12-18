@@ -1,0 +1,9 @@
+name = "Resume Optimizer"
+description = "Tailors resume bullets and skills to a job description."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+resume = "resume.txt"
+job = "job.txt"

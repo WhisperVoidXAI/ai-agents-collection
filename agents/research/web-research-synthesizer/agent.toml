@@ -1,0 +1,8 @@
+name = "Web Research Synthesizer"
+description = "Synthesises research material into findings, evidence and open questions."
+kind = "llm"
+temperature = 0.35
+language = "en"
+
+[inputs]  # input name = example file in examples/
+material = "material.txt"

@@ -1,0 +1,8 @@
+name = "Tone Rewriter"
+description = "Rewrites text in a requested tone while keeping its meaning."
+kind = "llm"
+temperature = 0.25
+language = "en"
+
+[inputs]  # input name = example file in examples/
+request = "request.txt"

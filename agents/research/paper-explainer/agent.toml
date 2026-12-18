@@ -1,0 +1,8 @@
+name = "Academic Paper Explainer"
+description = "Explains an academic paper: problem, method, findings and limitations."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+paper = "paper.txt"

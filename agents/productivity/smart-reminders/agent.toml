@@ -1,0 +1,6 @@
+name = "Smart Reminders"
+description = "Schedules reminders before each deadline based on priority."
+kind = "python"
+
+[inputs]  # input name = example file in examples/
+tasks = "tasks.csv"

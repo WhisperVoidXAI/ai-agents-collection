@@ -1,0 +1,6 @@
+name = "Calendar Conflict Resolver"
+description = "Detects overlapping or back-to-back events and suggests which one to move."
+kind = "python"
+
+[inputs]  # input name = example file in examples/
+calendar = "calendar.csv"

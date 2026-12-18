@@ -1,0 +1,8 @@
+name = "Daily Reflection Coach"
+description = "Turns notes about the day into wins, gaps, lessons and next steps."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+day = "day.txt"

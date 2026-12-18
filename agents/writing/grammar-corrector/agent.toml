@@ -1,0 +1,8 @@
+name = "Grammar Corrector"
+description = "Fixes grammar, spelling and punctuation with minimal edits."
+kind = "llm"
+temperature = 0.1
+language = "en"
+
+[inputs]  # input name = example file in examples/
+text = "text.txt"

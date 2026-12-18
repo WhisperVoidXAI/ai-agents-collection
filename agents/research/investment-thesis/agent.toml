@@ -1,0 +1,8 @@
+name = "Investment Thesis Generator"
+description = "Drafts a balanced investment thesis with risks and catalysts."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+company = "company.txt"

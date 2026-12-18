@@ -1,0 +1,8 @@
+name = "Survey Insight Extractor"
+description = "Extracts themes, sentiment and insights from survey responses."
+kind = "llm"
+temperature = 0.3
+language = "en"
+
+[inputs]  # input name = example file in examples/
+responses = "responses.txt"

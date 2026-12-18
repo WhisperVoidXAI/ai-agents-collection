@@ -1,0 +1,8 @@
+name = "Customer Support Responder"
+description = "Drafts an empathetic, policy-aware reply to a customer message."
+kind = "llm"
+temperature = 0.35
+language = "en"
+
+[inputs]  # input name = example file in examples/
+ticket = "ticket.txt"
